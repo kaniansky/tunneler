@@ -4,6 +4,13 @@ All notable changes to Tunneler. Versions follow [semantic versioning](https://s
 by pushing a version tag (see CONTRIBUTING.md). Up to its version 6.0.1 the game was called Tunneler Online:
 those releases are tagged `online-vX.Y.Z`, their changes are in [docs/CHANGELOG-online.md](docs/CHANGELOG-online.md).
 
+## 1.5.6
+
+Plays with 1.5.0 - 1.5.5 (nothing in the game changed).
+
+- The Android app supports devices with 16 KB memory pages: its native library is built with NDK r28 (16 KB aligned -
+  Google Play's production track refuses 4 KB). Up to 1.5.5 it was 4 KB aligned.
+
 ## 1.5.5
 
 Plays with 1.5.0 - 1.5.4 (nothing in the game changed).

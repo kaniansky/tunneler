@@ -65,12 +65,12 @@ What differs from the desktop app:
   `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android`
 - JDK 17 or newer (21 works) - `JAVA_HOME`.
 - Android SDK (`ANDROID_HOME`, e.g. `~/Android/Sdk`) with the command-line tools and the NDK
-  27.2.12479018 (`sdkmanager --install "ndk;27.2.12479018"`; `NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018`).
+  28.2.13676358 (`sdkmanager --install "ndk;28.2.13676358"`; `NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358`). NDK r28 or newer: it links the native library 16 KB page aligned (Google Play production refuses 4 KB - r27 built 1.5.5 and older so, `readelf -lW` LOAD align 0x1000).
   Gradle downloads the platform (android-37) and build tools it needs into the SDK by itself.
 
 ```sh
 export ANDROID_HOME=$HOME/Android/Sdk
-export NDK_HOME=$ANDROID_HOME/ndk/27.2.12479018
+export NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358
 export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
 ```
 
@@ -129,7 +129,7 @@ stay unsigned.
 
 `.github/workflows/app-build.yml`, job `android` (release.yml calls the workflow for every `vX.Y.Z`
 tag; a push to an `app/**` branch or a manual run builds workflow artifacts only): Java 21, NDK
-27.2.12479018, the four Rust targets, `tauri android build --apk --aab`, and attaches to the release
+28.2.13676358, the four Rust targets, `tauri android build --apk --aab`, and attaches to the release
 
 - `tunneler-<v>-android.apk` and `tunneler-<v>-android.aab` - signed, with the repository
   secrets
