@@ -17,8 +17,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/kaniansky/tunneler/releases/download/v1.5.5/tunneler-1.5.5_amd64.deb
-        sha256: 39bfb9603ea37600fe3f4fa8af828bf6589c0dc44f7db2263e584043d7d305ec
+        url: https://github.com/kaniansky/tunneler/releases/download/v1.5.6/tunneler-1.5.6_amd64.deb
+        sha256: a86722051f2b884983802c692f0d31111c5fde44f00636598f421ecef362a734
         dest-filename: tunneler.deb
         only-arches: [x86_64]
         x-checker-data:
@@ -28,8 +28,8 @@ modules:
           url-query: '"https://github.com/kaniansky/tunneler/releases/download/v" + $version + "/tunneler-" + $version + "_amd64.deb"'
           is-main-source: true
       - type: file
-        url: https://github.com/kaniansky/tunneler/releases/download/v1.5.5/tunneler-1.5.5_arm64.deb
-        sha256: 0f2e6dbdf94de5a1ad9b3f39c17a54ce83bb222b0969ed9145f41d2f44360934
+        url: https://github.com/kaniansky/tunneler/releases/download/v1.5.6/tunneler-1.5.6_arm64.deb
+        sha256: 8577a936b61853168676ddbb96337162af59bf4fedabca3626c1c24f18a6e6e5
         dest-filename: tunneler.deb
         only-arches: [aarch64]
         x-checker-data:
@@ -39,8 +39,8 @@ modules:
           url-query: '"https://github.com/kaniansky/tunneler/releases/download/v" + $version + "/tunneler-" + $version + "_arm64.deb"'
       - type: git
         url: https://github.com/kaniansky/tunneler.git
-        tag: v1.5.5
-        commit: 4cb643d212fbf36b7808995f0603e1f33cca7e19
+        tag: v1.5.6
+        commit: 22b3b48dcf49dd25c3b8f05ec0d5d280cb9b2eb7
         dest: upstream
         x-checker-data:
           type: git
